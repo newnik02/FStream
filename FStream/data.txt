@@ -1,0 +1,5 @@
+Ivanov 0
+Ivanova 1
+Petrov 0
+Sidorova 1
+Makarov 0

@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="FStream/FStream.vcxproj" Id="5d370749-2977-406c-ba7c-e70a502b7e66" />
+</Solution>
